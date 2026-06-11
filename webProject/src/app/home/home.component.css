@@ -1,0 +1,82 @@
+@import '~bootstrap-icons/font/bootstrap-icons.css';
+.loading-spinner-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.8); /* Semi-transparent white background */
+  z-index: 1000; /* Ensure it appears on top of other elements */
+}
+
+/* Center the spinner within the overlay */
+.loading-spinner-overlay .d-flex {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.no-spinner::-webkit-inner-spin-button,
+.no-spinner::-webkit-outer-spin-button {
+  -webkit-appearance: none !important;
+}
+.password-input {
+  position: relative;
+
+
+}
+
+.password-input input[type="password"] {
+  padding-right: 35px; /* Space for the eye icon */
+}
+
+.password-toggle-icon-1{
+  position: absolute;
+  top: 23%;
+  right: 30px;
+  transform: translateY(-50%);
+  cursor: pointer;
+} 
+
+.password-toggle-icon-2 {
+  position: absolute;
+  top: 54%;
+  right: 30px;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+
+.addEXPENSE:hover {
+    opacity: 0.5;
+  }
+  .col .text-right {
+    margin-left: -20%;
+  }
+
+  .alert-custom {
+    background-color: rgb(153, 134, 51);
+    border-color: rgb(0, 0, 0);
+    color: white;
+  }
+  .chart-container {
+    width: 48.486%;
+    background-color: #10004b;
+    border-radius: 10px; /* Adjust the radius value as needed */
+    padding: 5px; /* Optional: Add padding for better appearance */
+    margin: 5px;
+    
+
+  }
+  .canvasjs-chart-container {
+    border-radius: 10px; /* Adjust the radius value as needed */
+  }
+  
+
+
+  /* Styles specific to big screens */
+  @media (max-width: 550px) {
+    .col .text-right {
+      margin-left: 0px;
+    }
+  }

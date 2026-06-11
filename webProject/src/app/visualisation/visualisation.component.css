@@ -1,0 +1,66 @@
+@import '~bootstrap-icons/font/bootstrap-icons.css';
+.loading-spinner-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.8); /* Semi-transparent white background */
+  z-index: 1000; /* Ensure it appears on top of other elements */
+}
+
+/* Center the spinner within the overlay */
+.loading-spinner-overlay .d-flex {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.no-spinner::-webkit-inner-spin-button,
+.no-spinner::-webkit-outer-spin-button {
+  -webkit-appearance: none !important;
+}
+.password-input {
+  position: relative;
+
+
+}
+
+.password-input input[type="password"] {
+  padding-right: 35px; /* Space for the eye icon */
+}
+
+.password-toggle-icon-1{
+  position: absolute;
+  top: 23%;
+  right: 30px;
+  transform: translateY(-50%);
+  cursor: pointer;
+} 
+
+.password-toggle-icon-2 {
+  position: absolute;
+  top: 54%;
+  right: 30px;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+.container {
+    display: flex;
+    flex-direction: column;
+
+  }
+  
+  .centered {
+    text-align: center;
+  }
+  .form-fields {
+    display: flex;
+    gap: 10px; /* Adjust the gap between mat-form-fields */
+    align-items: center;
+    justify-content: center;
+    margin-top: 2%;
+  }
+
+  
